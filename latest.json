@@ -2,19 +2,19 @@
   "student": {
     "version": "1.2.0",
     "url": "https://raw.githubusercontent.com/TokenForge-io/bitebell-updates/main/student-1.2.0.zip",
-    "checksum": "314903f00f5f07f880c19038e0c151b4788288b804497aad0a5b793bc3c24016",
+    "checksum": "cfbd904791ae751a007334678238911bef5a4ac017ad4cfab0e4ffaffdb56be1",
     "minNative": "1.2.0",
     "apk": "https://raw.githubusercontent.com/TokenForge-io/bitebell-updates/main/BiteBell-Student.apk",
     "notes": "Simpler ordering: placed, ready, done. Pay on delivery or UPI. No packaging charge. Back button fixed.",
-    "published": "2026-12-22T09:45:28.039Z"
+    "published": "2026-12-22T09:52:50.997Z"
   },
   "owner": {
     "version": "1.2.0",
     "url": "https://raw.githubusercontent.com/TokenForge-io/bitebell-updates/main/owner-1.2.0.zip",
-    "checksum": "5838949385d5b3f5f7151533264b63125cc31b6cb8c3594b2db2ab458676d751",
+    "checksum": "f77101a9c634546ba25bcced05864b61e003db2c112c149347ecc298ca8d69cc",
     "minNative": "1.2.0",
     "apk": "https://raw.githubusercontent.com/TokenForge-io/bitebell-updates/main/BiteBell-CanteenOwner.apk",
     "notes": "Simpler ordering: placed, ready, done. Pay on delivery or UPI. No packaging charge. Back button fixed.",
-    "published": "2026-12-22T09:45:28.138Z"
+    "published": "2026-12-22T09:52:51.103Z"
   }
 }
